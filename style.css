@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: black;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* الصفحة الأولى */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* الكتابة */
+#typing {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* الزر */
+button {
+  padding: 12px 25px;
+  border: none;
+  background: pink;
+  color: black;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+/* القلوب */
+.heart {
+  position: fixed;
+  bottom: 0;
+  color: red;
+  animation: floatUp 4s linear;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-800px);
+    opacity: 0;
+  }
+}
+
+/* الصور */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 50px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: 0.5s ease;
+}
+
+/* overlay */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 15px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  text-align: center;
+  transform: translateY(100%);
+  transition: 0.5s ease;
+}
+
+/* hover effect 🔥 */
+.card:hover img {
+  transform: scale(1.15);
+}
+
+.card:hover .overlay {
+  transform: translateY(0);
+}
+/* الرسالة */
+.message {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
